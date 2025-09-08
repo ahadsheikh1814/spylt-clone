@@ -2,6 +2,7 @@ import gsap from "gsap"
 import Navbar from "./components/Navbar"
 import HeroSections from "./sections/HeroSections"
 import { ScrollTrigger } from "gsap/all"
+import MassageSection from "./sections/MassageSection"
 
 const App = () => {
   gsap.registerPlugin(ScrollTrigger)
@@ -9,7 +10,8 @@ const App = () => {
     <main>
       <Navbar/>
       <HeroSections/>
-      <div className="h-dvh border-red-500"></div>
+      <MassageSection/>
+      <div className="h-dvh"></div>
     </main>
   )
 }
